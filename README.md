@@ -89,7 +89,7 @@ or your secret manager; never commit API keys or callback secrets.
 - Model page: https://runapi.ai/models/pixverse
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - Product docs: https://runapi.ai/docs/api/pixverse/text-to-video
-- Pricing and rate limits: https://runapi.ai/models/pixverse/pixverse-v6
+- Pricing and rate limits: https://runapi.ai/models/pixverse
 - Full catalog: https://runapi.ai/models
 - GitHub repository: https://github.com/runapi-ai/pixverse-php
 - Multi-language SDK repository: https://github.com/runapi-ai/pixverse-sdk
